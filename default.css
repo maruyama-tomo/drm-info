@@ -1,0 +1,40 @@
+:root {
+    background: #333;
+    color: #eee;
+    font-family: system-ui, sans-serif;
+    font-size: 11pt;
+}
+
+h1 {
+    margin: 0.25em;
+}
+main {
+    margin: -4px;
+}
+main fieldset {
+    border: 1px solid #666;
+    float: left;
+    margin: 4px;
+}
+main fieldset table {
+    border-collapse: collapse;
+}
+main fieldset table th,
+main fieldset table td {
+    border-bottom: 1px dashed #666;
+    padding: 4px 8px;
+    text-align: left;
+    white-space: pre-line;
+}
+main fieldset table tbody th {
+    text-align: right;
+}
+main fieldset table tbody td:empty::after {
+    content: "?";
+}
+main fieldset table tbody tr:not(:has(td:not(:empty))) {
+    color: #999;
+}
+main fieldset table tbody tr:not(:has(td:not(:empty))) td::after {
+    content: "-";
+}
